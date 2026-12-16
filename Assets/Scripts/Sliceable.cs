@@ -2,32 +2,32 @@ using UnityEngine;
 
 public class Sliceable : MonoBehaviour
 {
-    [SerializeField] GameObject[] stages;          // orden: entero, intermedios..., cortado
-    [SerializeField, Min(1)] int cutsPerStage = 1; // cortes necesarios para pasar a la siguiente etapa
-    [SerializeField] float cutCooldown = 0.3f;     // segundos entre cortes
+    [SerializeField] GameObject whole;
+    [SerializeField] GameObject half;
+    [SerializeField] GameObject sliced;
+    [SerializeField] float cutCooldown = 0.3f; // segundos entre cortes
 
-    int cuts;
+    int stage; // 0 = entero, 1 = medio, 2 = cortado
     float lastCutTime = -10f;
-
-    int MaxCuts => (stages.Length - 1) * cutsPerStage;
 
     void Awake() => ShowStage(0);
 
     // Devuelve true si el corte ha contado
     public bool Slice(Vector3 knifeVelocity)
     {
-        if (stages.Length < 2 || cuts >= MaxCuts) return false;
+        if (stage >= 2) return false;
         if (Time.time - lastCutTime < cutCooldown) return false;
 
         lastCutTime = Time.time;
-        cuts++;
-        ShowStage(cuts / cutsPerStage);
+        stage++;
+        ShowStage(stage);
         return true;
     }
 
-    void ShowStage(int index)
+    void ShowStage(int s)
     {
-        for (int i = 0; i < stages.Length; i++)
-            if (stages[i]) stages[i].SetActive(i == index);
+        whole.SetActive(s == 0);
+        half.SetActive(s == 1);
+        sliced.SetActive(s == 2);
     }
 }
