@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fee5d71a1ac5c464f9efeef5a7d7ca3d, type: 3}
+  m_Name: IngredientPool
+  m_EditorClassIdentifier: Assembly-CSharp::IngredientPool
+  ingredients:
+  - {fileID: 11400000, guid: e20cd1d478a1ae14c814b645ca7f07b0, type: 2}
+  - {fileID: 11400000, guid: d80825ef4bcd9a44092f40bf7d475688, type: 2}
+  - {fileID: 11400000, guid: 69ac4e9f2f240944cada17d7fa2880d6, type: 2}
+  - {fileID: 11400000, guid: 051c4b20725ac2d41a1049d31d6b1227, type: 2}
+  - {fileID: 11400000, guid: 4461e091a95cbc34d8c4d2610ba532a9, type: 2}
