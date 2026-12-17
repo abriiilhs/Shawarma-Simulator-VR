@@ -1,25 +1,41 @@
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.XR.Interaction.Toolkit.Interactors;
 
-// Va en el objeto kebab_montado.
-// Necesita un Collider (marcado como Trigger si quieres que "pegue" ingredientes)
-// y un Rigidbody (o Rigidbody2D) para que Unity genere los eventos de contacto.
+// Va en el objeto KebabMuntat.
+// Detecta los ingredientes colocados en los XRSocketInteractor de sus hijos.
 public class KebabMontado : MonoBehaviour
 {
-    [Tooltip("Si está activo, los ingredientes que entren en el trigger se unen al kebab automáticamente")]
-    public bool autoAttach = true;
+    [Tooltip("Une como hijos los ingredientes que entren en el trigger. Desactívalo si usas sockets")]
+    public bool autoAttach = false;
 
     public bool Consumed { get; private set; }
 
-    // Devuelve los ingredientes unidos al kebab (hijos con IngredientItem)
+    // Devuelve los ingredientes de los sockets y los unidos como hijos
     public List<Ingredient> GetIngredients()
     {
         var list = new List<Ingredient>();
-        foreach (var item in GetComponentsInChildren<IngredientItem>())
+        foreach (var item in GetItems())
         {
             if (item.data != null) list.Add(item.data);
         }
         return list;
+    }
+
+    HashSet<IngredientItem> GetItems()
+    {
+        // HashSet para no contar dos veces el mismo ingrediente
+        var items = new HashSet<IngredientItem>(GetComponentsInChildren<IngredientItem>());
+
+        foreach (var socket in GetComponentsInChildren<XRSocketInteractor>())
+        {
+            foreach (var selected in socket.interactablesSelected)
+            {
+                var item = selected.transform.GetComponentInChildren<IngredientItem>();
+                if (item != null) items.Add(item);
+            }
+        }
+        return items;
     }
 
     // Se llama cuando el cliente lo acepta
@@ -27,6 +43,11 @@ public class KebabMontado : MonoBehaviour
     {
         if (Consumed) return;
         Consumed = true;
+
+        // Los objetos de los sockets no son hijos: hay que destruirlos aparte
+        foreach (var item in GetItems())
+            Destroy(item.gameObject);
+
         Destroy(gameObject);
     }
 

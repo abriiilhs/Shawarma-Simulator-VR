@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 6006951977953341064}
   - component: {fileID: 7902888538675140935}
   - component: {fileID: 1946493322383057371}
+  - component: {fileID: 1143223899449228854}
   m_Layer: 0
   m_Name: Patatas
   m_TagString: Untagged
@@ -55,6 +56,8 @@ MonoBehaviour:
   half: {fileID: 8392402610446038501}
   sliced: {fileID: 5489284836605828212}
   cutCooldown: 0.3
+  slicedLayers:
+    m_Bits: 64
 --- !u!54 &6006951977953341064
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -232,6 +235,19 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.12, y: 0.05, z: 0.07}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &1143223899449228854
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2182006400472949665}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 30bd6003c7be49b4db5b84ad418a11e2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ExtraProduct
+  type: 0
 --- !u!1 &3314975171384567800
 GameObject:
   m_ObjectHideFlags: 0
@@ -350,7 +366,6 @@ GameObject:
   m_Component:
   - component: {fileID: 5109347845209600073}
   - component: {fileID: 207293089766600972}
-  - component: {fileID: 425233847718175075}
   m_Layer: 0
   m_Name: Colider
   m_TagString: Untagged
@@ -394,19 +409,6 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.112328045, y: 0.01765731, z: 0.08977458}
   m_Center: {x: -0.006634263, y: -0.001362415, z: 0.00020628546}
---- !u!114 &425233847718175075
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8345253904721825210}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 30bd6003c7be49b4db5b84ad418a11e2, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ExtraProduct
-  type: 0
 --- !u!1 &8523163076321489533
 GameObject:
   m_ObjectHideFlags: 0

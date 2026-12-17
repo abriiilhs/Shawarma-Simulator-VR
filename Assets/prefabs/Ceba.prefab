@@ -94,7 +94,6 @@ GameObject:
   m_Component:
   - component: {fileID: 4967623309992463815}
   - component: {fileID: 3766554616450513714}
-  - component: {fileID: 8415941935007676146}
   m_Layer: 0
   m_Name: Colider
   m_TagString: Untagged
@@ -138,19 +137,6 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.112328045, y: 0.01765731, z: 0.08977458}
   m_Center: {x: -0.006634263, y: -0.001362415, z: 0.00020628546}
---- !u!114 &8415941935007676146
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4704257036044709563}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 25becdeed3a550c41b4115a8079e80c4, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::IngredientItem
-  data: {fileID: 11400000, guid: 051c4b20725ac2d41a1049d31d6b1227, type: 2}
 --- !u!1 &4953020656900069382
 GameObject:
   m_ObjectHideFlags: 0
@@ -219,6 +205,7 @@ GameObject:
   - component: {fileID: 2017739250763044202}
   - component: {fileID: 3645767894906344501}
   - component: {fileID: 751024181992545249}
+  - component: {fileID: -2330501608285323201}
   m_Layer: 0
   m_Name: Ceba
   m_TagString: Untagged
@@ -261,6 +248,8 @@ MonoBehaviour:
   half: {fileID: 5162809205178927259}
   sliced: {fileID: 987642261393035267}
   cutCooldown: 0.3
+  slicedLayers:
+    m_Bits: 8
 --- !u!54 &2017739250763044202
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -438,6 +427,19 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.12, y: 0.05, z: 0.07}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &-2330501608285323201
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7482143876593240940}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 25becdeed3a550c41b4115a8079e80c4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::IngredientItem
+  data: {fileID: 11400000, guid: 051c4b20725ac2d41a1049d31d6b1227, type: 2}
 --- !u!1001 &1060789629722575917
 PrefabInstance:
   m_ObjectHideFlags: 0
