@@ -72,6 +72,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: shawarma_blocking_pa
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 75898f62988c5f548a9eceb795cefb07, type: 3}
+      propertyPath: m_TagString
+      value: Deletable
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
