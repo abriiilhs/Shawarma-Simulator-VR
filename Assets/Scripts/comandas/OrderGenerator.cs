@@ -32,6 +32,21 @@ public class KebabOrder
         if (wantsDrink) text += " + Bebida";
         return text;
     }
+    public string ToBubbleText()
+    {
+        var names = new List<string>();
+        foreach (var i in ingredients) names.Add(i.displayName);
+
+        string text = "Vull un kebab amb:\n" + string.Join(", ", names);
+
+        var extras = new List<string>();
+        if (wantsFries) extras.Add("patates");
+        if (wantsDrink) extras.Add("beguda");
+        if (extras.Count > 0)
+            text += "\nI també: " + string.Join(" i ", extras);
+
+        return text;
+    }
 }
 
 public class OrderGenerator : MonoBehaviour
@@ -66,6 +81,7 @@ public class OrderGenerator : MonoBehaviour
         // Extras independientes: ninguno, solo patatas, solo bebida o los dos
         order.wantsFries = Random.value < probabilidadPatatas;
         order.wantsDrink = Random.value < probabilidadBebida;
+
 
         return order;
     }

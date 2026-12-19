@@ -15,6 +15,9 @@ public class Customer : MonoBehaviour
     [Header("Movimiento")]
     public float moveSpeed = 3f;
 
+    [Header("UI")]
+    public OrderBubble bubble;
+
     public State state { get; private set; } = State.Queued;
     public KebabOrder order { get; private set; }
 
@@ -85,6 +88,8 @@ public class Customer : MonoBehaviour
         WaitTimeLeft = waitTime;
         state = State.Waiting;
         Debug.Log("Cliente pide: " + order);
+
+        if (bubble != null) bubble.Show(order.ToBubbleText());
     }
 
     void StartLeaving()
