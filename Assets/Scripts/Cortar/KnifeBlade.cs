@@ -17,11 +17,20 @@ public class KnifeBlade : MonoBehaviour
 
     void OnTriggerEnter(Collider other)
     {
+        if (velocity.magnitude < minCutSpeed) return;
+
+        bool cutCounted = false;
+
         Sliceable sliceable = other.GetComponentInParent<Sliceable>();
-        if (sliceable == null) return;
-
-        if (velocity.magnitude < minCutSpeed) return; // evita cortar al apoyar el cuchillo
-
-        sliceable.Slice(velocity);
+        if (sliceable != null)
+        {
+            cutCounted = sliceable.Slice(velocity);
+        }
+        else
+        {
+            MeatRoll roll = other.GetComponentInParent<MeatRoll>();
+            if (roll != null) cutCounted = roll.Cut(velocity);
+        }
     }
+
 }
