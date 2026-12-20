@@ -16,16 +16,23 @@ public class LockInSocket : MonoBehaviour
     {
         if (args.interactableObject is not XRBaseInteractable item) return;
 
-        // Remove only Default, keeping the ingredient's own layer
+        // Quita solo Default, conservando la capa propia del ingrediente
         item.interactionLayers = item.interactionLayers & ~InteractionLayerMask.GetMask("Default");
 
-        // Stop the ingredient physically pushing against the kebab
-        var kebab = GetComponentInParent<XRGrabInteractable>();
+        // Evita que el ingrediente empuje al kebab (solo colliders sólidos, no triggers)
+        XRGrabInteractable kebab = GetComponentInParent<XRGrabInteractable>();
         if (kebab != null)
         {
-            foreach (var itemCol in item.GetComponentsInChildren<Collider>())
-                foreach (var kebabCol in kebab.colliders)
+            foreach (Collider itemCol in item.GetComponentsInChildren<Collider>())
+            {
+                if (itemCol.isTrigger) continue;
+
+                foreach (Collider kebabCol in kebab.colliders)
+                {
+                    if (kebabCol == null || kebabCol.isTrigger) continue;
                     Physics.IgnoreCollision(itemCol, kebabCol);
+                }
+            }
         }
 
         Debug.Log($"{name} locked {item.name}", item);

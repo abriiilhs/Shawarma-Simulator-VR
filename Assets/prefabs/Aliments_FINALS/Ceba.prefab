@@ -111,8 +111,7 @@ MonoBehaviour:
   half: {fileID: 4536892129946745747}
   sliced: {fileID: 6435088393157509192}
   cutCooldown: 0.3
-  slicedLayers:
-    m_Bits: 8
+  layerWhenFullySliced: Ceba
 --- !u!54 &2095507669561032971
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -491,7 +490,7 @@ PrefabInstance:
     - target: {fileID: 8468258526941819482, guid: f5afcb7f49afad5419049090809f5cc7, type: 3}
       propertyPath: m_Mesh
       value: 
-      objectReference: {fileID: -3481333313681862279, guid: 64af8c9b9dd9c7d4f903dc88bc100192, type: 3}
+      objectReference: {fileID: 518665676980684792, guid: 3f00867d6bd310d4cad2f04c19975d06, type: 3}
     - target: {fileID: 9171031756790316709, guid: f5afcb7f49afad5419049090809f5cc7, type: 3}
       propertyPath: m_RootOrder
       value: 0
@@ -606,7 +605,7 @@ PrefabInstance:
     - target: {fileID: 8468258526941819482, guid: f5afcb7f49afad5419049090809f5cc7, type: 3}
       propertyPath: m_Mesh
       value: 
-      objectReference: {fileID: 4126380803342267584, guid: 8b038b08f77496947bc57dd7c7b522d9, type: 3}
+      objectReference: {fileID: -5438829621089070462, guid: 66ab7cdc4274a004283ae98548e0000e, type: 3}
     - target: {fileID: 8715892259302707255, guid: f5afcb7f49afad5419049090809f5cc7, type: 3}
       propertyPath: m_LocalRotation.w
       value: 0.8129887
@@ -741,7 +740,7 @@ PrefabInstance:
     - target: {fileID: 8468258526941819482, guid: f5afcb7f49afad5419049090809f5cc7, type: 3}
       propertyPath: m_Mesh
       value: 
-      objectReference: {fileID: 790659904506333220, guid: e0944832a84332b458368cd65761aab7, type: 3}
+      objectReference: {fileID: 4879908845329538825, guid: b33d1d9757f5dff4bbd7730aacaba9c8, type: 3}
     - target: {fileID: 9171031756790316709, guid: f5afcb7f49afad5419049090809f5cc7, type: 3}
       propertyPath: m_RootOrder
       value: 0
