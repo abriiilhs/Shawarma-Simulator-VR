@@ -563,7 +563,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 46aaa451dfd997a44baad154170d6b6a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Customer
-  waitTime: 70
+  waitTime: 90
   leaveTime: 20
   moveSpeed: 2.45
   bubble: {fileID: 5300614081148784104}
