@@ -185,7 +185,7 @@ MonoBehaviour:
   spawnPoint: {fileID: 411412072}
   counterPoint: {fileID: 2085171456}
   exitPoint: {fileID: 651649634}
-  queueOffset: {x: 2, y: 0, z: 0}
+  queueOffset: {x: 1, y: 0, z: 0}
   maxQueueSize: 4
   spawnInterval: 2
   totalCustomers: 0
