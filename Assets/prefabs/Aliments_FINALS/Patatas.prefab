@@ -317,6 +317,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a53a31d549625204582bba2b123f1f84, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Friable
+  FryTime: 3
+  onTimerFinished:
+    m_PersistentCalls:
+      m_Calls: []
   fried: {fileID: 4180624200928923937}
 --- !u!54 &31984033925995181
 Rigidbody:

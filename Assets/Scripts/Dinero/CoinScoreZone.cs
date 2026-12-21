@@ -5,7 +5,7 @@ public class CoinScoreZone : MonoBehaviour
 {
     public int bigCoinPoints = 10;
     public int smallCoinPoints = 1;
-    public Text scoreText; // Optional: assign a legacy UI Text to display the score
+    public Text scoreText; 
 
     private int score = 0;
 
@@ -31,12 +31,12 @@ public class CoinScoreZone : MonoBehaviour
     private void AddScore(int points)
     {
         score += points;
-        Debug.Log("Score: " + score);
+        Debug.Log("Diners: " + score +"€");
         UpdateText();
     }
 
     private void UpdateText()
     {
-        if (scoreText != null) scoreText.text = "Score: " + score;
+        if (scoreText != null) scoreText.text = "Diners: " + score + "€";
     }
 }
