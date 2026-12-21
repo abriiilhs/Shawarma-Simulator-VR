@@ -9,7 +9,7 @@ Download the .apk file in your Meta Quest 3 device to test the app or download t
 
 ## Usage
 
-You can play both with your hands, through hand-tracking or using Meta Quest controllers. You have to fullfill your customers requests by grabbing the knife and cutting the vegetables and the meat, fry the potatoes dipping them in the fryer and hand drinks to your customers. Get as much money as you can.
+Play both with your hands, through hand-tracking. You have to fullfill your customers requests by grabbing the knife and cutting the vegetables and the meat, fry the potatoes dipping them in the fryer and hand drinks to your customers. Get as much money as you can.
 
 ## Credits
 
