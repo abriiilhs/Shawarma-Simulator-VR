@@ -1,11 +1,11 @@
 using UnityEngine;
-using UnityEngine.UI;
+using TMPro;
 
 public class CoinScoreZone : MonoBehaviour
 {
     public int bigCoinPoints = 10;
     public int smallCoinPoints = 1;
-    public Text scoreText; 
+    public TMP_Text scoreText;
 
     private int score = 0;
 
@@ -31,7 +31,7 @@ public class CoinScoreZone : MonoBehaviour
     private void AddScore(int points)
     {
         score += points;
-        Debug.Log("Diners: " + score +"€");
+        Debug.Log("Diners: " + score + "€");
         UpdateText();
     }
 
